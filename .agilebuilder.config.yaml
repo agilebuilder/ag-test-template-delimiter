@@ -1,0 +1,12 @@
+version: '1.0'
+name: template-delimiter
+variables:
+  enabled: true
+  delimiter: "<%"
+  filePatterns:
+    mode: all
+  inquirerQuestions:
+    - name: projectName
+      type: input
+      required: true
+      default: angle-app
